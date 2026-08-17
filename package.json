@@ -2,10 +2,11 @@
   "name": "tcsl-league-bot",
   "version": "1.0.0",
   "description": "Discord Football League Management Bot built with Node.js, TypeScript, discord.js, Prisma, and PostgreSQL",
-  "main": "dist/index.js",
+  "main": "./dist/index.js",
   "scripts": {
     "build": "tsc",
-    "start": "node dist/index.js",
+    "postinstall": "prisma generate",
+    "start": "npx prisma migrate deploy && npm run build && node ./dist/index.js",
     "dev": "ts-node src/index.ts",
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate dev",

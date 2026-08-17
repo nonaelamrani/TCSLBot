@@ -1,3 +1,6 @@
+<<<<<<< HEAD
+# TCSLBot
+=======
 # ⚽ TCSL Discord Football League Management Bot
 
 A production-ready Discord bot for managing a soccer/football league, built with **Node.js**, **TypeScript**, **discord.js v14**, **Prisma ORM**, and **PostgreSQL** hosted on **Render**.
@@ -101,3 +104,4 @@ A production-ready Discord bot for managing a soccer/football league, built with
 - `/logs channel [channel]` — Set audit logs Discord channel (Admin Only).
 - `/audit [player/team]` — Query Case audit logs.
 - `/admin backup` — Export safe logical JSON database backup (Admin Only).
+>>>>>>> a346fe3 (feat: complete production implementation of TCSL Football League Management Bot)
